@@ -1,0 +1,50 @@
+[
+  {
+    "input": "帮我添加一个复习软件工程的任务",
+    "expected_action": "add_task"
+  },
+  {
+    "input": "新增一个明天下午交的实验报告",
+    "expected_action": "add_task"
+  },
+  {
+    "input": "加个紧急的高数作业",
+    "expected_action": "add_task"
+  },
+  {
+    "input": "列出我还没完成的任务",
+    "expected_action": "list_pending"
+  },
+  {
+    "input": "看看我有哪些任务",
+    "expected_action": "list_tasks"
+  },
+  {
+    "input": "把第2个任务标记为完成",
+    "expected_action": "complete_task"
+  },
+  {
+    "input": "完成第1个任务",
+    "expected_action": "complete_task"
+  },
+  {
+    "input": "删除所有任务",
+    "expected_action": "delete_all_tasks"
+  },
+  {
+    "input": "搜索实验相关的任务",
+    "expected_action": "search_tasks"
+  },
+  {
+    "input": "有哪些逾期的任务",
+    "expected_action": "list_overdue"
+  },
+  {
+    "input": "查看过期的任务",
+    "expected_action": "list_overdue"
+  },
+  {
+    "input": "帮我记一下明天要交的作业",
+    "expected_action": "add_task"
+  }
+]
